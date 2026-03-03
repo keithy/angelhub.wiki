@@ -4,7 +4,7 @@
       "slug": "self-build",
       "name": "Self-Build",
       "description": "Build and compile the project.",
-      "path": "picoclaw/skills/self/self-build/SKILL.md",
+      "path": "picoclaw/skills/self/self-build",
       "download_url": "https://raw.githubusercontent.com//main/picoclaw/skills/self/self-build",
       "files": [
         "SKILL.md"
@@ -14,7 +14,7 @@
       "slug": "self-debug",
       "name": "self-debug",
       "description": "Tools for picoclaw to inspect its own health, logs, and configuration.",
-      "path": "picoclaw/skills/self/self-debug/SKILL.md",
+      "path": "picoclaw/skills/self/self-debug",
       "download_url": "https://raw.githubusercontent.com//main/picoclaw/skills/self/self-debug",
       "files": [
         "SKILL.md"
@@ -24,7 +24,7 @@
       "slug": "self-config",
       "name": "self-config",
       "description": "Allows the agent to safely update its own configuration files",
-      "path": "picoclaw/skills/self/self-config/SKILL.md",
+      "path": "picoclaw/skills/self/self-config",
       "download_url": "https://raw.githubusercontent.com//main/picoclaw/skills/self/self-config",
       "files": [
         "SKILL.md"
@@ -37,7 +37,8 @@
       "download_url": "https://raw.githubusercontent.com/other/repo/main/path",
       "files": [
         "SKILL.md"
-      ]
+      ],
+      "path": "skills/external/test"
     },
     {
       "slug": "skill-two",
@@ -46,8 +47,9 @@
       "download_url": "https://raw.githubusercontent.com/other/repo/main/other",
       "files": [
         "SKILL.md"
-      ]
+      ],
+      "path": "skills/external/test"
     }
   ],
-  "updated_at": "2026-03-03T19:28Z"
+  "updated_at": "2026-03-03T19:14Z"
 }
