@@ -1,4 +1,4 @@
-{"version":1,"updated_at":"2026-03-03T08:28:27Z","skills":[
+{"version":1,"updated_at":"2026-03-03T08:56:04Z","skills":[
   {
     "slug": "self-build",
     "name": "Self-Build",
@@ -17,9 +17,9 @@
     "download_url": "https://raw.githubusercontent.com/keithy/angelhub/main/picoclaw/skills/self/self-debug",
     "files": [
       "SKILL.md",
-      "install-service-systemd.sh",
-      "debug.sh",
-      "install-service-launchd.sh"
+      "scripts/install-service-systemd.sh",
+      "scripts/debug.sh",
+      "scripts/install-service-launchd.sh"
     ]
   },
   {
@@ -30,9 +30,9 @@
     "download_url": "https://raw.githubusercontent.com/keithy/angelhub/main/picoclaw/skills/self/self-config",
     "files": [
       "SKILL.md",
-      "service.sh",
-      "config-patch.sh",
-      "config.sh"
+      "scripts/service.sh",
+      "scripts/config-patch.sh",
+      "scripts/config.sh"
     ]
   }
 ]}
