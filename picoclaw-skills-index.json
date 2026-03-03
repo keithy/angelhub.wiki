@@ -1,7 +1,63 @@
 {
   "skills": [
-    [],
-    []
+    [
+      {
+        "slug": "self-build",
+        "name": "Self-Build",
+        "description": "",
+        "path": "picoclaw/skills/self/self-build/SKILL.md",
+        "download_url": "https://raw.githubusercontent.com/keithy/angelhub/main/picoclaw/skills/self/self-build",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "slug": "self-debug",
+        "name": "self-debug",
+        "description": "name: self-debug",
+        "path": "picoclaw/skills/self/self-debug/SKILL.md",
+        "download_url": "https://raw.githubusercontent.com/keithy/angelhub/main/picoclaw/skills/self/self-debug",
+        "files": [
+          "SKILL.md",
+          "scripts/install-service-systemd.sh",
+          "scripts/debug.sh",
+          "scripts/install-service-launchd.sh"
+        ]
+      },
+      {
+        "slug": "self-config",
+        "name": "self-config",
+        "description": "name: self-config",
+        "path": "picoclaw/skills/self/self-config/SKILL.md",
+        "download_url": "https://raw.githubusercontent.com/keithy/angelhub/main/picoclaw/skills/self/self-config",
+        "files": [
+          "SKILL.md",
+          "scripts/service.sh",
+          "scripts/config-patch.sh",
+          "scripts/config.sh"
+        ]
+      }
+    ],
+    [
+      {
+        "slug": "skill-one",
+        "name": "Skill One",
+        "description": "From external source",
+        "download_url": "https://raw.githubusercontent.com/other/repo/main/path",
+        "files": [
+          "SKILL.md"
+        ]
+      },
+      {
+        "slug": "skill-two",
+        "name": "Skill Two",
+        "description": "Another external skill",
+        "download_url": "https://raw.githubusercontent.com/other/repo/main/other",
+        "files": [
+          "SKILL.md"
+        ]
+      }
+    ]
   ],
-  "updated_at": "2026-03-03T17:39:08Z"
+  "updated_at": "2026-03-03T17:50:34Z"
 }
