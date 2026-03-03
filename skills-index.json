@@ -1,23 +1,38 @@
-{"version":1,"updated_at":"2026-03-03T05:39:15Z","skills":[
+{"version":1,"updated_at":"2026-03-03T07:49:20Z","skills":[
   {
     "slug": "self-build",
     "name": "Self-Build",
     "description": "",
     "path": "picoclaw/skills/self/self-build/SKILL.md",
-    "download_url": "https://api.github.com/repos/keithy/angelhub/contents/picoclaw/skills/self/self-build"
+    "download_url": "https://api.github.com/repos/keithy/angelhub/contents/picoclaw/skills/self/self-build",
+    "files": [
+      "SKILL.md"
+    ]
   },
   {
     "slug": "self-debug",
     "name": "self-debug",
     "description": "name: self-debug",
     "path": "picoclaw/skills/self/self-debug/SKILL.md",
-    "download_url": "https://api.github.com/repos/keithy/angelhub/contents/picoclaw/skills/self/self-debug"
+    "download_url": "https://api.github.com/repos/keithy/angelhub/contents/picoclaw/skills/self/self-debug",
+    "files": [
+      "SKILL.md",
+      "install-service-systemd.sh",
+      "debug.sh",
+      "install-service-launchd.sh"
+    ]
   },
   {
     "slug": "self-config",
     "name": "self-config",
     "description": "name: self-config",
     "path": "picoclaw/skills/self/self-config/SKILL.md",
-    "download_url": "https://api.github.com/repos/keithy/angelhub/contents/picoclaw/skills/self/self-config"
+    "download_url": "https://api.github.com/repos/keithy/angelhub/contents/picoclaw/skills/self/self-config",
+    "files": [
+      "SKILL.md",
+      "service.sh",
+      "config-patch.sh",
+      "config.sh"
+    ]
   }
 ]}
