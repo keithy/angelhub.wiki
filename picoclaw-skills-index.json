@@ -2,38 +2,94 @@
   "skills": [
     {
       "slug": "self-build",
-      "name": "Self-Build",
-      "description": "Build and compile the project.",
-      "_path": "picoclaw/skills/self/self-build",
-      "download_url": "https://raw.githubusercontent.com/keithy/angelhub/main/picoclaw/skills/self/self-build",
+      "name": "self-build",
+      "description": "WIP - PLACEHOLDER -  Build, test, and contribute to PicoClaw with safe rollout.",
+      "_path": "picoclaw/skills/reflection/self-build",
+      "download_url": "https://raw.githubusercontent.com/keithy/angelhub/main/picoclaw/skills/reflection/self-build",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "test.md"
+      ]
+    },
+    {
+      "slug": "self-service-runit",
+      "name": "self-service-runit",
+      "description": "Install and manage picoclaw as a runit service.",
+      "_path": "picoclaw/skills/reflection/self-service-runit",
+      "download_url": "https://raw.githubusercontent.com/keithy/angelhub/main/picoclaw/skills/reflection/self-service-runit",
+      "files": [
+        "SKILL.md",
+        "test.md",
+        "scripts/install-service-runit.sh",
+        "scripts/bin/picoclaw-manager",
+        "scripts/bin/picoclaw-service"
+      ]
+    },
+    {
+      "slug": "self-service-launchd",
+      "name": "self-service-launchd",
+      "description": "Install and manage picoclaw as a launchd service on macOS.",
+      "_path": "picoclaw/skills/reflection/self-service-launchd",
+      "download_url": "https://raw.githubusercontent.com/keithy/angelhub/main/picoclaw/skills/reflection/self-service-launchd",
+      "files": [
+        "SKILL.md",
+        "test.md",
+        "scripts/install-service-launchd.sh",
+        "scripts/bin/picoclaw-manager",
+        "scripts/bin/picoclaw-service"
+      ]
+    },
+    {
+      "slug": "self-service-systemd",
+      "name": "self-service-systemd",
+      "description": "Install and manage picoclaw as a systemd service on Linux.",
+      "_path": "picoclaw/skills/reflection/self-service-systemd",
+      "download_url": "https://raw.githubusercontent.com/keithy/angelhub/main/picoclaw/skills/reflection/self-service-systemd",
+      "files": [
+        "SKILL.md",
+        "test.md",
+        "scripts/install-service-systemd.sh",
+        "scripts/picoclaw-bin.sh",
+        "scripts/bin/picoclaw-manager",
+        "scripts/bin/picoclaw-service"
       ]
     },
     {
       "slug": "self-debug",
       "name": "self-debug",
       "description": "Tools for picoclaw to inspect its own health, logs, and configuration.",
-      "_path": "picoclaw/skills/self/self-debug",
-      "download_url": "https://raw.githubusercontent.com/keithy/angelhub/main/picoclaw/skills/self/self-debug",
+      "_path": "picoclaw/skills/reflection/self-debug",
+      "download_url": "https://raw.githubusercontent.com/keithy/angelhub/main/picoclaw/skills/reflection/self-debug",
       "files": [
         "SKILL.md",
-        "scripts/install-service-systemd.sh",
-        "scripts/debug.sh",
-        "scripts/install-service-launchd.sh"
+        "test.md",
+        "scripts/debug.sh"
       ]
     },
     {
       "slug": "self-config",
       "name": "self-config",
       "description": "Allows the agent to safely update its own configuration files",
-      "_path": "picoclaw/skills/self/self-config",
-      "download_url": "https://raw.githubusercontent.com/keithy/angelhub/main/picoclaw/skills/self/self-config",
+      "_path": "picoclaw/skills/reflection/self-config",
+      "download_url": "https://raw.githubusercontent.com/keithy/angelhub/main/picoclaw/skills/reflection/self-config",
       "files": [
         "SKILL.md",
-        "scripts/service.sh",
+        "test.md",
         "scripts/config-patch.sh",
-        "scripts/config.sh"
+        "scripts/config.sh",
+        "scripts/picoclaw-safe-restart"
+      ]
+    },
+    {
+      "slug": "self-skill-audit",
+      "name": "self-skill-audit",
+      "description": "Debug environment variables and detect exposed secrets. SELF-VERIFY: Use this to check if sensitive credentials are being leaked to the AI process.",
+      "_path": "skills/keithy/reflection/self-skill-audit",
+      "download_url": "https://raw.githubusercontent.com/keithy/angelhub/main/skills/keithy/reflection/self-skill-audit",
+      "files": [
+        "SKILL.md",
+        "audit.sh",
+        "test.md"
       ]
     },
     {
@@ -44,7 +100,7 @@
       "files": [
         "SKILL.md"
       ],
-      "_path": "skills/external/test/skill-one"
+      "_path": "skills/external/dummy/skill-one"
     },
     {
       "slug": "skill-two",
@@ -54,8 +110,8 @@
       "files": [
         "SKILL.md"
       ],
-      "_path": "skills/external/test/skill-two"
+      "_path": "skills/external/dummy/skill-two"
     }
   ],
-  "updated_at": "2026-03-03T23:25Z"
+  "updated_at": "2026-03-05T00:00Z"
 }
