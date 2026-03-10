@@ -46,9 +46,14 @@ Create workflows that fetch skills from external repos and convert them to Angel
 
 ### External Formats to Support
 
+**ClawHub API Details:**
+- Base URL: `https://clawhub.ai/api/v1/skills`
+- Pagination: cursor-based (`nextCursor` field)
+- Rate limit: add delays between requests
+
 | Source | Format | Size | Notes |
 |--------|--------|------|-------|
-| **ClawHub** | SKILL.md + JSON API | ~5000 | Public OpenClaw registry |
+| **ClawHub** | SKILL.md + JSON API | ~7000+ | Public OpenClaw registry, cursor pagination |
 | **awesome-agent-skills** | SKILL.md | 500+ | VoltAgent's curated list |
 | **claude-skills** | SKILL.md | 180+ | alirezarezvani's production skills |
 | **GitHub topic: agent-skill** | SKILL.md | 270 repos | Various community skills |
@@ -63,7 +68,7 @@ Curated indexes that combine skills from multiple sources.
 ### Index Types
 
 1. **Source-specific mirrors**
-   - `clawhub-skills-index.json` - Public OpenClaw registry (~5000 skills)
+   - `clawhub-skills-index.json` - Public OpenClaw registry (~7000+ skills)
    - `awesome-agent-skills-index.json` - VoltAgent's curated list (500+)
    - `claude-skills-index.json` - alirezarezvani's production skills (180+)
    - `claude-code-skills-index.json` - GitHub topic collection
