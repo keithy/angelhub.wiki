@@ -136,6 +136,45 @@ Standardize skill testing and monitoring data using Nickel.
 - [ ] Add test runner workflow → Nickel output
 - [ ] Generate Wiki status page from Nickel
 
+## Agent Roles
+
+Three core roles for skill management, each with distinct personality and responsibilities:
+
+### Coding
+**Focus:** Build and generate
+- Workflow creation and maintenance
+- Importers for external skill formats
+- Dashboard builders and UI generators
+- Output generation (JSON, Markdown, Nickel)
+
+### Researching
+**Focus:** Discovery and analysis
+- Skills exploration and discovery
+- Comparing skill options
+- Writing reviews and documentation
+- Finding dependencies and relationships
+
+### Auditing
+**Focus:** Quality and safety
+- Code review for imported skills
+- Security auditing
+- Quarantine management (isolating bad skills)
+- Evaluating specificity vs. genericness
+- Dependency awareness and conflict detection
+
+### Sub-roles (Future)
+
+| Role | Parent | Notes |
+|------|--------|-------|
+| skill-explorer | Researching | Find skills across registries |
+| skills-reviewer | Researching | Write skill reviews |
+| security-auditor | Auditing | Check for vulnerabilities |
+| dependency-tracker | Auditing | Map skill dependencies |
+| quarantine-guard | Auditing | Manage blocked/removed skills |
+| workflow-writer | Coding | Create automation workflows |
+| importer | Coding | Convert external formats |
+| dashboard-builder | Coding | Build status/display UIs |
+
 ## Notes
 
 - **YAML-free** — All outputs in JSON/Nickel
