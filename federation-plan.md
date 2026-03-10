@@ -46,12 +46,15 @@ Create workflows that fetch skills from external repos and convert them to Angel
 
 ### External Formats to Support
 
-| Source | Skill File | Metadata | Notes |
-|--------|-----------|----------|-------|
-| ClawHub | SKILL.md | JSON API (stars, downloads, tags) | Public registry, ~5000 skills |
-| Claude Code | README.md | .claude-plugin/plugin.json | NPM distribution |
-| Other AngelHub instances | SKILL.md | - | Direct mirror |
-| MCP Servers | - | package.json | Future |
+| Source | Format | Size | Notes |
+|--------|--------|------|-------|
+| **ClawHub** | SKILL.md + JSON API | ~5000 | Public OpenClaw registry |
+| **awesome-agent-skills** | SKILL.md | 500+ | VoltAgent's curated list |
+| **claude-skills** | SKILL.md | 180+ | alirezarezvani's production skills |
+| **GitHub topic: agent-skill** | SKILL.md | 270 repos | Various community skills |
+| **GitHub topic: claude-code-skills** | SKILL.md | 364 repos | Claude Code specific |
+| **Claude Code plugins** | README.md + plugin.json | ~20 | Official Anthropic plugins |
+| **MCP Servers** | package.json | - | Future consideration |
 
 ## Phase 2: Themed Indexes
 
@@ -60,8 +63,10 @@ Curated indexes that combine skills from multiple sources.
 ### Index Types
 
 1. **Source-specific mirrors**
-   - `clawhub-skills-index.json` - Public OpenClaw registry
-   - `claude-code-skills-index.json`
+   - `clawhub-skills-index.json` - Public OpenClaw registry (~5000 skills)
+   - `awesome-agent-skills-index.json` - VoltAgent's curated list (500+)
+   - `claude-skills-index.json` - alirezarezvani's production skills (180+)
+   - `claude-code-skills-index.json` - GitHub topic collection
    - `openclaw-skills-index.json`
 
 2. **Use-case indexes**
