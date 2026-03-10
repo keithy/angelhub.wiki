@@ -48,6 +48,7 @@ Create workflows that fetch skills from external repos and convert them to Angel
 
 | Source | Skill File | Metadata | Notes |
 |--------|-----------|----------|-------|
+| ClawHub | SKILL.md | JSON API (stars, downloads, tags) | Public registry, ~5000 skills |
 | Claude Code | README.md | .claude-plugin/plugin.json | NPM distribution |
 | Other AngelHub instances | SKILL.md | - | Direct mirror |
 | MCP Servers | - | package.json | Future |
@@ -59,6 +60,7 @@ Curated indexes that combine skills from multiple sources.
 ### Index Types
 
 1. **Source-specific mirrors**
+   - `clawhub-skills-index.json` - Public OpenClaw registry
    - `claude-code-skills-index.json`
    - `openclaw-skills-index.json`
 
